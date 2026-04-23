@@ -1,0 +1,1 @@
+# SignalRGB_FreeWolf_X6_plugin
